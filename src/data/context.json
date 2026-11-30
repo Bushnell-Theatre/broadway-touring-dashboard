@@ -37,22 +37,22 @@
     "weather": {
       "events": [
         {
+          "type": "Flash Flood",
+          "begin": "2019-08-07",
+          "end": "2019-08-07",
+          "magnitude": null,
+          "narrative": "In Bloomfield, a car was stuck in flash flood waters at Coventry Street and Merriam Avenue, with two people rescued."
+        },
+        {
           "type": "Flood",
           "begin": "2019-08-07",
           "end": "2019-08-07",
           "magnitude": null,
           "narrative": "In Hartford, Milford Street at Homestead Avenue was flooded and impassable."
-        },
-        {
-          "type": "Flash Flood",
-          "begin": "2019-08-07",
-          "end": "2019-08-07",
-          "magnitude": null,
-          "narrative": "In West Hartford, Albany Avenue at Mohegan Drive was flooded and impassable. Cars were stuck in flash flood waters at King Philip Drive and Brewster Road.  There were reports of eight cars stuck in flash flood waters on Mohegan Drive near the intersection with Brewster Road, which was impassable."
         }
       ],
       "significant": true,
-      "summary": "Flood; Flash Flood"
+      "summary": "Flash Flood; Flood"
     },
     "economic": {
       "consumer_confidence": 89.8,
@@ -503,8 +503,8 @@
           "type": "Thunderstorm Wind",
           "begin": "2021-11-13",
           "end": "2021-11-13",
-          "magnitude": "70.00 EG",
-          "narrative": "In Windsor Locks at 404 PM EST. the ASOS at Bradley International Airport (KBDL) recorded a gust to 47 knots.  However, the Bradley Weather Contract Observer Supervisor estimated that a gust to 70 knots occurred within one-half mile of the ASOS.  A small brick wall just outside of the Signature b..."
+          "magnitude": "50.00 EG",
+          "narrative": "In Marlborough, a tree and power lines were down on Walker Lane at Pettengill Road."
         }
       ],
       "significant": true,
@@ -1066,8 +1066,8 @@
           "type": "Thunderstorm Wind",
           "begin": "2022-08-26",
           "end": "2022-08-26",
-          "magnitude": "50.00 EG",
-          "narrative": "In Windsor, a large tree was down on Stone Road."
+          "magnitude": "55.00 EG",
+          "narrative": "In East Windsor, numerous trees and wires were down in the Broad Brook section of town."
         },
         {
           "type": "Flood",
@@ -1279,7 +1279,7 @@
           "begin": "2022-11-30",
           "end": "2022-11-30",
           "magnitude": "43.00 EG",
-          "narrative": "In Burlington, a tree was down on Rio Road."
+          "narrative": "In New Britain, a tree was down on Adams Street."
         }
       ],
       "significant": true,
@@ -1715,14 +1715,14 @@
           "begin": "2023-07-04",
           "end": "2023-07-04",
           "magnitude": null,
-          "narrative": "In Hartford, several cars were stuck in flood waters on Scarborough St."
+          "narrative": "In Hartford, a car was stuck in flood waters on Prospect St."
         },
         {
           "type": "Flash Flood",
           "begin": "2023-07-08",
           "end": "2023-07-08",
           "magnitude": null,
-          "narrative": "In Suffield, Hale St at Taintor St was closed due to flooding."
+          "narrative": "In Windsor Locks, there was significant street flooding on East St."
         }
       ],
       "significant": true,
@@ -1794,13 +1794,6 @@
     "weather": {
       "events": [
         {
-          "type": "Thunderstorm Wind",
-          "begin": "2023-07-25",
-          "end": "2023-07-25",
-          "magnitude": "50.00 EG",
-          "narrative": "In Southington, trees and wires were down across the road near East St at Kensington Rd."
-        },
-        {
           "type": "Flash Flood",
           "begin": "2023-07-25",
           "end": "2023-07-25",
@@ -1809,14 +1802,21 @@
         },
         {
           "type": "Thunderstorm Wind",
+          "begin": "2023-07-25",
+          "end": "2023-07-25",
+          "magnitude": "50.00 EG",
+          "narrative": "In Southington, trees and wires were down across the road near East St at Kensington Rd."
+        },
+        {
+          "type": "Thunderstorm Wind",
           "begin": "2023-07-27",
           "end": "2023-07-27",
           "magnitude": "50.00 EG",
-          "narrative": "In Farmington, wires were down on Rt. 4 and New Britain Ave."
+          "narrative": "In West Hartford, a tree was down on wires and a utility pole was snapped."
         }
       ],
       "significant": true,
-      "summary": "Thunderstorm Wind; Flash Flood"
+      "summary": "Flash Flood; Thunderstorm Wind"
     },
     "economic": {
       "consumer_confidence": 71.5,
@@ -2489,13 +2489,6 @@
     "weather": {
       "events": [
         {
-          "type": "Thunderstorm Wind",
-          "begin": "2024-06-21",
-          "end": "2024-06-21",
-          "magnitude": "50.00 EG",
-          "narrative": "In East Windsor, there was a tree down near South Rd and Phelps Rd. There was a utility pole and wires down at Phelps Rd and Rt 5."
-        },
-        {
           "type": "Flood",
           "begin": "2024-06-21",
           "end": "2024-06-21",
@@ -2508,10 +2501,17 @@
           "end": "2024-06-21",
           "magnitude": null,
           "narrative": "In Avon, parts of Rt 44 had flooding with water covering the road."
+        },
+        {
+          "type": "Thunderstorm Wind",
+          "begin": "2024-06-21",
+          "end": "2024-06-21",
+          "magnitude": "50.00 EG",
+          "narrative": "In East Windsor, there was a tree down near South Rd and Phelps Rd. There was a utility pole and wires down at Phelps Rd and Rt 5."
         }
       ],
       "significant": true,
-      "summary": "Thunderstorm Wind; Flood; Flash Flood"
+      "summary": "Flood; Flash Flood; Thunderstorm Wind"
     },
     "economic": {
       "consumer_confidence": 68.2,
@@ -2528,14 +2528,14 @@
           "begin": "2024-06-23",
           "end": "2024-06-23",
           "magnitude": "50.00 EG",
-          "narrative": "In Southington, there were many reports of trees and wires down across town. There were unconfirmed reports of trees down on at least two homes."
+          "narrative": "In East Hartford, a tree was down blocking Burnham St. In Windsor some trees were down along Poquonock Ave and Kennedy Rd. Also in Windsor, a large limb fell onto a house."
         },
         {
           "type": "Thunderstorm Wind",
           "begin": "2024-06-26",
           "end": "2024-06-26",
-          "magnitude": "67.00 MG",
-          "narrative": "At Bradley Airport the ASOS Station (KBDL) gusted to 77 mph."
+          "magnitude": "50.00 EG",
+          "narrative": "In Manchester, trees and power lines were downed near the intersection of South Main and Spring St."
         }
       ],
       "significant": true,
@@ -2552,22 +2552,22 @@
     "weather": {
       "events": [
         {
-          "type": "Flash Flood",
-          "begin": "2024-06-30",
-          "end": "2024-06-30",
-          "magnitude": null,
-          "narrative": "In Plainville, a spotter reported widespread flooding in the area."
-        },
-        {
           "type": "Thunderstorm Wind",
           "begin": "2024-06-30",
           "end": "2024-06-30",
           "magnitude": "52.00 MG",
           "narrative": "In Newington, a spotter measured a gust to 60 mph."
+        },
+        {
+          "type": "Flash Flood",
+          "begin": "2024-06-30",
+          "end": "2024-06-30",
+          "magnitude": null,
+          "narrative": "In Plainville, a spotter reported widespread flooding in the area."
         }
       ],
       "significant": true,
-      "summary": "Flash Flood; Thunderstorm Wind"
+      "summary": "Thunderstorm Wind; Flash Flood"
     },
     "economic": {
       "consumer_confidence": 68.2,
@@ -3316,7 +3316,7 @@
           "begin": "2025-07-20",
           "end": "2025-07-20",
           "magnitude": "50.00 EG",
-          "narrative": "A tree was down on wires and a tree was down on a house."
+          "narrative": "There were three downed powerline wires on Bushy Hill Rd."
         }
       ],
       "significant": true,
@@ -3410,7 +3410,7 @@
           "begin": "2025-09-06",
           "end": "2025-09-06",
           "magnitude": "50.00 EG",
-          "narrative": "In New Britain, power lines and a tree were down through a house."
+          "narrative": "In Burlington, two trees were down blocking Sand Bank Hill Rd."
         }
       ],
       "significant": true,
@@ -4017,7 +4017,7 @@
           "begin": "2026-07-04",
           "end": "2026-07-04",
           "magnitude": "50.00 EG",
-          "narrative": "In Bristol, multiple power lines were down across town."
+          "narrative": "In Southington, multiple trees were reported down on I-84. In Southington, multiple trees reported down on I-84."
         }
       ],
       "significant": true,
@@ -4084,9 +4084,24 @@
   },
   "2026-08-02": {
     "weather": {
-      "events": [],
-      "significant": false,
-      "summary": null
+      "events": [
+        {
+          "type": "Flash Flood",
+          "begin": "2026-08-03",
+          "end": "2026-08-03",
+          "magnitude": null,
+          "narrative": "In Southington, I-84 had the right lane flooded."
+        },
+        {
+          "type": "Thunderstorm Wind",
+          "begin": "2026-08-07",
+          "end": "2026-08-07",
+          "magnitude": "50.00 EG",
+          "narrative": "There was a downed tree near the intersection of Terrys Plain Rd and Hallview Dr."
+        }
+      ],
+      "significant": true,
+      "summary": "Flash Flood; Thunderstorm Wind"
     },
     "economic": {
       "consumer_confidence": 51.7,
@@ -4206,8 +4221,8 @@
       "summary": null
     },
     "economic": {
-      "consumer_confidence": 48.1,
-      "ct_unemployment": 5.1,
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
       "confidence_trend": "stable",
       "source_month": "2026-10"
     }
@@ -4219,8 +4234,8 @@
       "summary": null
     },
     "economic": {
-      "consumer_confidence": 48.1,
-      "ct_unemployment": 5.1,
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
       "confidence_trend": "stable",
       "source_month": "2026-10"
     }
@@ -4232,8 +4247,8 @@
       "summary": null
     },
     "economic": {
-      "consumer_confidence": 48.1,
-      "ct_unemployment": 5.1,
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
       "confidence_trend": "stable",
       "source_month": "2026-10"
     }
@@ -4245,8 +4260,8 @@
       "summary": null
     },
     "economic": {
-      "consumer_confidence": 48.1,
-      "ct_unemployment": 5.1,
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
       "confidence_trend": "stable",
       "source_month": "2026-10"
     }
@@ -4258,8 +4273,8 @@
       "summary": null
     },
     "economic": {
-      "consumer_confidence": 48.1,
-      "ct_unemployment": 5.1,
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
       "confidence_trend": "stable",
       "source_month": "2026-11"
     }
@@ -4271,8 +4286,21 @@
       "summary": null
     },
     "economic": {
-      "consumer_confidence": 48.1,
-      "ct_unemployment": 5.1,
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
+      "confidence_trend": "stable",
+      "source_month": "2026-11"
+    }
+  },
+  "2026-11-22": {
+    "weather": {
+      "events": [],
+      "significant": false,
+      "summary": null
+    },
+    "economic": {
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
       "confidence_trend": "stable",
       "source_month": "2026-11"
     }
