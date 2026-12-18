@@ -4343,5 +4343,18 @@
       "confidence_trend": "stable",
       "source_month": "2026-12"
     }
+  },
+  "2026-12-13": {
+    "weather": {
+      "events": [],
+      "significant": false,
+      "summary": null
+    },
+    "economic": {
+      "consumer_confidence": 48.0,
+      "ct_unemployment": 4.8,
+      "confidence_trend": "stable",
+      "source_month": "2026-12"
+    }
   }
 }
